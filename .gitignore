@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+# datasets / outputs
+data/
+outputs/
+logs/
+scripts/keemin/tmp/
+wandb/
+# editor
+*.swp
+.vscode/
+.DS_Store
+
+# keep directory placeholders
+!scripts/.gitkeep
+!slurm/.gitkeep
+!logs/.gitkeep
+!data/.gitkeep
+!outputs/.gitkeep
